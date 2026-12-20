@@ -10,13 +10,7 @@ A Java and Hibernate ORM console application demonstrating **bidirectional `@Man
 - Lombok `@Data` with `@ToString.Exclude` to avoid `StackOverflowError` in bidirectional links
 - Automatic schema creation and updates via `hbm2ddl.auto=update`
 
-## Tech Stack
-- **Language:** Java 17
-- **ORM:** Hibernate Core (`7.3.11.Final`) / Jakarta Persistence
-- **Database:** Oracle Database XE (`ojdbc8` `23.8.0.25.04`)
-- **Build Tool:** Maven
-- **Utilities:** Project Lombok (`1.18.48`)
-- **IDE:** Eclipse IDE
+
 
 ## How to Run
 1. **Clone the repository:**
