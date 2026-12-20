@@ -18,3 +18,7 @@ A Java and Hibernate ORM console application demonstrating **bidirectional `@Man
 - **Utilities:** Project Lombok (`1.18.48`)
 - **IDE:** Eclipse IDE
 
+## How to Run
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Utkarsh-FSD/hibernate-many-to-many-mapping.git](https://github.com/Utkarsh-FSD/hibernate-many-to-many-mapping.git)
